@@ -1,0 +1,2 @@
+source /home/ilya/MIPT/Protect_information/Project/esp32_csi_secure_messaging/build/bootloader/gdbinit/symbols
+source /home/ilya/MIPT/Protect_information/Project/esp32_csi_secure_messaging/build/bootloader/gdbinit/connect
